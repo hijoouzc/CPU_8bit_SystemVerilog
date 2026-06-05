@@ -1,0 +1,11 @@
+# Vivado Simulator artifacts
+sim/*
+!sim/.gitkeep
+
+# Thư mục build hoặc rác của các hệ điều hành
+.DS_Store
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/
