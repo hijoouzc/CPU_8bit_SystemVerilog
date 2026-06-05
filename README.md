@@ -1,4 +1,4 @@
-Đây là bản thiết kế kiến trúc chi tiết cho CPU 8-bit Single-cycle dựa trên tập lệnh 16-bit Custom ISA chúng ta vừa định nghĩa, cùng với kế hoạch triển khai RTL chuyên nghiệp.
+Đây là bản thiết kế kiến trúc chi tiết cho CPU 8-bit Single-cycle dựa trên tập lệnh 16-bit Custom ISA.
 
 ### 1. Bản thiết kế Kiến trúc (Microarchitecture)
 
